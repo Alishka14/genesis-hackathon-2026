@@ -1,0 +1,1841 @@
+[
+  {
+    "slug": "protherma-o",
+    "name": "Огнезащитная краска Protherma О для металлоконструкций",
+    "code": null,
+    "manufacturer": "protherm",
+    "category": "ognezaschitnye-pokrytiya",
+    "materialType": "fire-retardant",
+    "summary": "Огнезащитная краска на органической основе для стальных несущих конструкций: колонн, балок, ферм и связей. Предназначена для повышения предела огнестойкости металла.",
+    "purpose": [
+      "Огнезащита стальных несущих конструкций",
+      "Повышение предела огнестойкости металлоконструкций"
+    ],
+    "surfaces": [
+      "metal"
+    ],
+    "usage": "Новые объекты и ремонт существующих конструкций (по данным страницы товара)",
+    "applicationAreas": [
+      "Колонны, балки, фермы, связи",
+      "Новое строительство и реконструкция"
+    ],
+    "objectTypes": [
+      "zhilye-kompleksy",
+      "skladskie-kompleksy",
+      "promyshlennye-predpriyatiya",
+      "kommercheskie-zdaniya",
+      "metallokonstrukcii"
+    ],
+    "tasks": [
+      "ognezaschita"
+    ],
+    "specs": [
+      {
+        "label": "Основа",
+        "value": "Органическая"
+      },
+      {
+        "label": "Тип поверхности",
+        "value": "Металлическая"
+      },
+      {
+        "label": "Цвет",
+        "value": "Белый"
+      },
+      {
+        "label": "Страна производства (по данным карточки)",
+        "value": "Казахстан"
+      },
+      {
+        "label": "Температура хранения",
+        "value": "от +5 до +40 °C"
+      },
+      {
+        "label": "Срок хранения",
+        "value": "12 месяцев"
+      },
+      {
+        "label": "Рабочая температура окружающей среды",
+        "value": "от −60 до +50 °C (атрибуты карточки)"
+      }
+    ],
+    "consumption": null,
+    "packages": [
+      {
+        "size": 25,
+        "unit": "kg",
+        "label": "Тара 25 кг"
+      }
+    ],
+    "components": "Не указано в источнике",
+    "storage": "Хранение при температуре от +5 до +40 °C, срок хранения 12 месяцев.",
+    "calculationMethod": "Норма расхода в источнике не опубликована. Расход огнезащиты зависит от требуемого предела огнестойкости, приведённой толщины металла и сертифицированной системы покрытия — используйте ручной ввод нормы из проекта огнезащиты или консультацию.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p127889491-ognezaschitnaya-kraska-protherma.html",
+      "title": "Огнезащитная краска Protherma О для металлоконструкций",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "protherma-vodno-dispersnaya",
+      "politaks-99ak-1",
+      "politaks-99ep-2",
+      "politaks-88al-1gs"
+    ],
+    "keywords": [
+      "огнезащита",
+      "огнезащитная краска",
+      "металлоконструкции",
+      "Protherma",
+      "огнестойкость"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "protherma-vodno-dispersnaya",
+    "name": "Огнезащитная краска Protherma водно-дисперсная",
+    "code": null,
+    "manufacturer": "protherm",
+    "category": "ognezaschitnye-pokrytiya",
+    "materialType": "fire-retardant",
+    "summary": "Вспучивающееся огнезащитное покрытие на водно-дисперсионной основе для стальных несущих элементов. При нагреве выше 200 °C образует теплоизолирующую пену, замедляющую прогрев металла.",
+    "purpose": [
+      "Огнезащита стальных несущих элементов",
+      "Повышение огнестойкости металлоконструкций"
+    ],
+    "surfaces": [
+      "metal"
+    ],
+    "usage": "Жилое, гражданское и промышленное строительство (по данным страницы товара)",
+    "applicationAreas": [
+      "Колонны, балки, фермы, связи",
+      "Жилое, гражданское и промышленное строительство"
+    ],
+    "objectTypes": [
+      "zhilye-kompleksy",
+      "kommercheskie-zdaniya",
+      "skladskie-kompleksy",
+      "metallokonstrukcii"
+    ],
+    "tasks": [
+      "ognezaschita"
+    ],
+    "specs": [
+      {
+        "label": "Основа",
+        "value": "Водно-дисперсионная, вспучивающаяся"
+      },
+      {
+        "label": "Тип поверхности",
+        "value": "Металлическая"
+      },
+      {
+        "label": "Цвет",
+        "value": "Серый"
+      },
+      {
+        "label": "Способ нанесения",
+        "value": "Механизированный"
+      },
+      {
+        "label": "Страна производства (по данным карточки)",
+        "value": "Казахстан"
+      },
+      {
+        "label": "Срок хранения",
+        "value": "12 месяцев"
+      }
+    ],
+    "consumption": null,
+    "packages": [
+      {
+        "size": 20,
+        "unit": "kg",
+        "label": "Пластиковое ведро 20 кг"
+      }
+    ],
+    "components": "Не указано в источнике",
+    "storage": "Срок хранения 12 месяцев.",
+    "calculationMethod": "Норма расхода в источнике не опубликована. Требуется толщина покрытия из проекта огнезащиты (зависит от предела огнестойкости и приведённой толщины металла).",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p127889496-ognezaschitnaya-kraska-protherma.html",
+      "title": "Огнезащитная краска Protherma водно-дисперсная",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "protherma-o",
+      "politaks-99ak-1",
+      "politaks-99ep-2"
+    ],
+    "keywords": [
+      "огнезащита",
+      "водно-дисперсная",
+      "вспучивающаяся",
+      "Protherma",
+      "металлоконструкции"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-99ak-1",
+    "name": "Огнезащитная эмаль акриловая однокомпонентная Политакс 99AK 1",
+    "code": "Политакс 99AK 1",
+    "manufacturer": "politaks",
+    "category": "ognezaschitnye-pokrytiya",
+    "materialType": "fire-retardant",
+    "summary": "Однокомпонентная вспучивающаяся огнезащитная акриловая эмаль для стальных конструкций. Матовая. По данным источника повышает предел огнестойкости металлоконструкций до R120.",
+    "purpose": [
+      "Огнезащита стальных конструкций",
+      "Объекты с повышенными требованиями огнезащиты"
+    ],
+    "surfaces": [
+      "metal"
+    ],
+    "usage": "Жилищное, гражданское и промышленное строительство; среднеагрессивная среда",
+    "applicationAreas": [
+      "Стальные металлоконструкции",
+      "Жилищное, гражданское и промышленное строительство"
+    ],
+    "objectTypes": [
+      "zhilye-kompleksy",
+      "kommercheskie-zdaniya",
+      "skladskie-kompleksy",
+      "promyshlennye-predpriyatiya",
+      "metallokonstrukcii"
+    ],
+    "tasks": [
+      "ognezaschita"
+    ],
+    "specs": [
+      {
+        "label": "Связующее",
+        "value": "Акриловое, вспучивающегося типа, органическая основа"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Однокомпонентная"
+      },
+      {
+        "label": "Блеск",
+        "value": "Матовая"
+      },
+      {
+        "label": "Предел огнестойкости (заявлено в источнике)",
+        "value": "до R120"
+      },
+      {
+        "label": "Температура эксплуатации покрытия",
+        "value": "от −60 до +60 °C"
+      },
+      {
+        "label": "Подготовка",
+        "value": "Обязательное грунтование антикоррозионным грунтом (в источнике — Политакс 88AL 1GS)"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −35 до +45 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 1.2,
+      "max": 1.2,
+      "unit": "kg",
+      "basis": "per_thickness",
+      "raw": "1,2 кг/м² при толщине 0,75 мм",
+      "referenceThicknessMm": 0.75,
+      "note": "Расход указан для толщины 0,75 мм. Требуемую толщину определяет проект огнезащиты."
+    },
+    "packages": [
+      {
+        "size": 25,
+        "unit": "kg",
+        "label": "Металлическая тара 25 кг"
+      }
+    ],
+    "components": "Однокомпонентная",
+    "storage": "Гарантийный срок хранения в таре производителя — 6 месяцев; хранить и транспортировать от −35 °C до +45 °C.",
+    "calculationMethod": "Расход = площадь × 1,2 кг/м² × (толщина по проекту / 0,75 мм) × коэффициент запаса. Количество слоёв не умножается повторно: норма задана на толщину покрытия.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p135657149-ognezaschitnaya-emal-akrilovaya.html",
+      "title": "Огнезащитная эмаль акриловая однокомпонентная (Политакс 99AK 1)",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-99ep-2",
+      "politaks-88al-1gs",
+      "protherma-o"
+    ],
+    "keywords": [
+      "огнезащитная эмаль",
+      "R120",
+      "акриловая",
+      "99AK",
+      "металлоконструкции"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-99ep-2",
+    "name": "Огнезащитная эмаль эпоксидная двухкомпонентная Политакс 99EP 2",
+    "code": "Политакс 99EP 2",
+    "manufacturer": "politaks",
+    "category": "ognezaschitnye-pokrytiya",
+    "materialType": "fire-retardant",
+    "summary": "Двухкомпонентная вспучивающаяся огнезащитная эпоксидная эмаль для металла с химической стойкостью. По данным источника повышает предел огнестойкости до R45, R60, R90 и R120 в зависимости от толщины покрытия.",
+    "purpose": [
+      "Огнезащита металлоконструкций в агрессивных средах",
+      "Огнезащитное, антикоррозионное и химстойкое покрытие"
+    ],
+    "surfaces": [
+      "metal"
+    ],
+    "usage": "Внутри помещений и снаружи; без УФ-стойкости — для улицы рекомендован светостойкий финиш",
+    "applicationAreas": [
+      "Химические и нефтеперерабатывающие предприятия",
+      "Речные и морские порты и причалы",
+      "Технологические узлы, перекрытия, воздуховоды"
+    ],
+    "objectTypes": [
+      "promyshlennye-predpriyatiya",
+      "infrastrukturnye-obekty",
+      "metallokonstrukcii",
+      "skladskie-kompleksy"
+    ],
+    "tasks": [
+      "ognezaschita",
+      "antikorrozionnaya-zaschita"
+    ],
+    "specs": [
+      {
+        "label": "Связующее",
+        "value": "Эпоксидное с термостойкими наполнителями, полиамидный отвердитель"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Двухкомпонентная"
+      },
+      {
+        "label": "Блеск",
+        "value": "Полуматовая"
+      },
+      {
+        "label": "Предел огнестойкости (заявлено в источнике)",
+        "value": "R45, R60, R90, R120 — зависит от толщины"
+      },
+      {
+        "label": "УФ-стойкость",
+        "value": "Нет — требуется светостойкий финишный слой на улице"
+      },
+      {
+        "label": "Срок службы (заявлено в источнике)",
+        "value": "не менее 25 лет"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −35 до +45 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 1.0,
+      "max": 1.0,
+      "unit": "kg",
+      "basis": "per_thickness",
+      "raw": "1 кг/м² при толщине 1 мм",
+      "referenceThicknessMm": 1.0,
+      "note": "Требуемую толщину определяет проект огнезащиты."
+    },
+    "packages": [
+      {
+        "size": 22,
+        "unit": "kg",
+        "label": "Комплект 22 кг (20 кг + 2 кг)"
+      }
+    ],
+    "components": "Двухкомпонентная",
+    "storage": "Гарантийный срок хранения в таре производителя — 6 месяцев; хранить и транспортировать от −35 °C до +45 °C.",
+    "calculationMethod": "Расход = площадь × 1 кг/м² × (толщина по проекту / 1 мм) × коэффициент запаса. Слои не умножаются повторно.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p135657153-ognezaschitnaya-emal-epoksidnaya.html",
+      "title": "Огнезащитная эмаль эпоксидная двухкомпонентная (Политакс 99EP 2)",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-99ak-1",
+      "politaks-44ep-2zn",
+      "politaks-88epv-2gs",
+      "protherma-o"
+    ],
+    "keywords": [
+      "огнезащита",
+      "эпоксидная",
+      "химстойкая",
+      "R90",
+      "R120",
+      "99EP"
+    ],
+    "sourceNotes": [
+      "На странице источника в тексте встречается обозначение «99АК 2», код товара — «Политакс 99EP 2». Требуется сверка с технической документацией производителя."
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01"
+  },
+  {
+    "slug": "politaks-44ep-2zn",
+    "name": "Цинковая краска (холодное цинкование) Политакс 44EP 2Zn",
+    "code": "Политакс 44EP 2Zn",
+    "manufacturer": "politaks",
+    "category": "antikorrozionnye-pokrytiya",
+    "materialType": "primer",
+    "summary": "Двухкомпонентная цинконаполненная эпоксидная грунт-эмаль для металла. Применяется внутри помещений и на открытом воздухе, наносится по ржавчине, защищает от коррозии при повышенной влажности.",
+    "purpose": [
+      "Антикоррозионная защита металла",
+      "Холодное цинкование"
+    ],
+    "surfaces": [
+      "metal"
+    ],
+    "usage": "Внутри помещений и на открытом воздухе",
+    "applicationAreas": [
+      "Металлоконструкции в условиях повышенной влажности",
+      "Грунт под огнезащитные и финишные системы"
+    ],
+    "objectTypes": [
+      "skladskie-kompleksy",
+      "promyshlennye-predpriyatiya",
+      "metallokonstrukcii",
+      "infrastrukturnye-obekty"
+    ],
+    "tasks": [
+      "antikorrozionnaya-zaschita"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Цинконаполненная эпоксидная грунт-эмаль"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Двухкомпонентная"
+      },
+      {
+        "label": "Нанесение",
+        "value": "Допускается по ржавчине (по данным источника)"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −35 до +35 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 0.2,
+      "max": 0.25,
+      "unit": "kg",
+      "basis": "per_layer",
+      "raw": "200 – 250 г/м² на слой"
+    },
+    "packages": [
+      {
+        "size": 21,
+        "unit": "kg",
+        "label": "Комплект 21 кг (20 кг + 1 кг)"
+      }
+    ],
+    "components": "Двухкомпонентная",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от −35 °C до +35 °C.",
+    "calculationMethod": "Расход = площадь × норма на слой × количество слоёв × коэффициент запаса.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p115265064-tsinkovaya-kraska-holodnoe.html",
+      "title": "Цинковая краска (холодное цинкование)",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-88epv-2gs",
+      "politaks-22ep-2s",
+      "politaks-77pu-2s-50"
+    ],
+    "keywords": [
+      "холодное цинкование",
+      "цинковая краска",
+      "антикоррозия",
+      "грунт по ржавчине",
+      "44EP"
+    ],
+    "sourceNotes": [
+      "В атрибутах карточки Satu.kz указано «Основа краски: Полиуретановая», что противоречит описанию (эпоксидная). Требуется сверка с TDS производителя."
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01"
+  },
+  {
+    "slug": "politaks-88epv-2gs",
+    "name": "Эпоксидная быстросохнущая грунтовка для металла Политакс 88EPV 2GS",
+    "code": "Политакс 88EPV 2GS",
+    "manufacturer": "politaks",
+    "category": "antikorrozionnye-pokrytiya",
+    "materialType": "primer",
+    "summary": "Эпокси-виниловая двухкомпонентная грунтовка для антикоррозионной защиты металла и создания адгезионного слоя перед эпоксидными составами. Применяется внутри и снаружи помещений.",
+    "purpose": [
+      "Антикоррозионная защита металла",
+      "Адгезионный слой под эпоксидные эмали"
+    ],
+    "surfaces": [
+      "metal"
+    ],
+    "usage": "Внутри и снаружи помещений",
+    "applicationAreas": [
+      "Система с кислотоупорными, нефтестойкими и эпоксидными эмалями"
+    ],
+    "objectTypes": [
+      "promyshlennye-predpriyatiya",
+      "skladskie-kompleksy",
+      "metallokonstrukcii",
+      "infrastrukturnye-obekty"
+    ],
+    "tasks": [
+      "antikorrozionnaya-zaschita"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Эпокси-виниловая грунтовка"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Двухкомпонентная"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −30 до +35 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 0.16,
+      "max": 0.2,
+      "unit": "kg",
+      "basis": "per_layer",
+      "raw": "160 – 200 г/м² на слой"
+    },
+    "packages": [
+      {
+        "size": 23,
+        "unit": "kg",
+        "label": "Комплект 23 кг (20 кг + 3 кг)"
+      }
+    ],
+    "components": "Двухкомпонентная",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от −30 °C до +35 °C.",
+    "calculationMethod": "Расход = площадь × норма на слой × количество слоёв × коэффициент запаса.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p115265113-epoksidnaya-bystrosohnuschaya-gruntovka.html",
+      "title": "Эпоксидная быстросохнущая грунтовка для металла",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-22ep-2s",
+      "politaks-44ep-2zn",
+      "politaks-99ep-2"
+    ],
+    "keywords": [
+      "грунтовка по металлу",
+      "эпоксидная грунтовка",
+      "антикоррозия",
+      "88EPV"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-22ep-2s",
+    "name": "Эпоксидная эмаль для металла толстослойная Политакс 22EP 2S",
+    "code": "Политакс 22EP 2S",
+    "manufacturer": "politaks",
+    "category": "antikorrozionnye-pokrytiya",
+    "materialType": "enamel",
+    "summary": "Двухкомпонентная толстослойная эпоксидная эмаль для металла (до 500 мкм за одно нанесение). Кислотостойкое, химстойкое и масло-бензостойкое покрытие; применяется в системе с полиуретановым финишем.",
+    "purpose": [
+      "Антикоррозионная защита металла",
+      "Химстойкое покрытие"
+    ],
+    "surfaces": [
+      "metal"
+    ],
+    "usage": "Внутри помещений и на открытом воздухе — в системе с полиуретановым финишным покрытием",
+    "applicationAreas": [
+      "Металлоконструкции промышленных объектов",
+      "Системы с полиуретановым финишем"
+    ],
+    "objectTypes": [
+      "promyshlennye-predpriyatiya",
+      "skladskie-kompleksy",
+      "metallokonstrukcii"
+    ],
+    "tasks": [
+      "antikorrozionnaya-zaschita"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Эпоксидная эмаль"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Двухкомпонентная"
+      },
+      {
+        "label": "Толщина за одно нанесение",
+        "value": "до 500 мкм (по данным источника)"
+      },
+      {
+        "label": "Стойкость",
+        "value": "Кислотостойкая, химстойкая, масло-бензостойкая"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −35 до +35 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 0.3,
+      "max": 0.4,
+      "unit": "kg",
+      "basis": "per_layer",
+      "raw": "300 – 400 г/м² на слой"
+    },
+    "packages": [
+      {
+        "size": 28,
+        "unit": "kg",
+        "label": "Комплект 28 кг (25 кг + 3 кг)"
+      }
+    ],
+    "components": "Двухкомпонентная",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от −35 °C до +35 °C.",
+    "calculationMethod": "Расход = площадь × норма на слой × количество слоёв × коэффициент запаса.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p115265297-epoksidnaya-emal-dlya.html",
+      "title": "Эпоксидная эмаль для металла (Толстослойная)",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-88epv-2gs",
+      "politaks-77pu-2s-50",
+      "politaks-44ep-2zn"
+    ],
+    "keywords": [
+      "эпоксидная эмаль",
+      "толстослойная",
+      "металл",
+      "химстойкая",
+      "22EP"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-77pu-2s-50",
+    "name": "Двухкомпонентная полиуретановая эмаль-грунт для металла Политакс 77PU 2S/50",
+    "code": "Политакс 77PU 2S/50",
+    "manufacturer": "politaks",
+    "category": "antikorrozionnye-pokrytiya",
+    "materialType": "enamel",
+    "summary": "Двухкомпонентная особопрочная акрил-полиуретановая эмаль для металла. Быстросохнущая, с высокими декоративными качествами; применяется внутри помещений и на открытом воздухе.",
+    "purpose": [
+      "Защитно-декоративная окраска металла",
+      "Финишный слой антикоррозионной системы"
+    ],
+    "surfaces": [
+      "metal"
+    ],
+    "usage": "Внутри помещений и на открытом воздухе",
+    "applicationAreas": [
+      "Металлоконструкции, ограждения, оборудование"
+    ],
+    "objectTypes": [
+      "skladskie-kompleksy",
+      "kommercheskie-zdaniya",
+      "metallokonstrukcii",
+      "promyshlennye-predpriyatiya"
+    ],
+    "tasks": [
+      "antikorrozionnaya-zaschita"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Акрил-полиуретановая эмаль-грунт"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Двухкомпонентная"
+      },
+      {
+        "label": "Свойства",
+        "value": "Быстросохнущая, антивандальная, повышенная химстойкость"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −35 до +35 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 0.12,
+      "max": 0.14,
+      "unit": "kg",
+      "basis": "per_layer",
+      "raw": "120 – 140 г/м² на слой"
+    },
+    "packages": [
+      {
+        "size": 20,
+        "unit": "kg",
+        "label": "Комплект 20 кг (17 кг + 3 кг)"
+      }
+    ],
+    "components": "Двухкомпонентная",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от −35 °C до +35 °C.",
+    "calculationMethod": "Расход = площадь × норма на слой × количество слоёв × коэффициент запаса.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p115263319-dvuhkomponentnaya-poliuretanovaya-emal.html",
+      "title": "Двухкомпонентная полиуретановая эмаль-грунт для металла",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-22ep-2s",
+      "politaks-88al-1gs"
+    ],
+    "keywords": [
+      "полиуретановая эмаль",
+      "эмаль по металлу",
+      "грунт-эмаль",
+      "77PU"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-88al-1gs",
+    "name": "Грунтовка по металлу фосфатирующая алкидная Политакс 88AL 1GS",
+    "code": "Политакс 88AL 1GS",
+    "manufacturer": "politaks",
+    "category": "antikorrozionnye-pokrytiya",
+    "materialType": "primer",
+    "summary": "Однокомпонентная алкидная фосфатирующая грунтовка для металла (холодное фосфатирование). Матовая. Применяется внутри помещений и на улице, совместно с алкидными эмалями или как самостоятельное покрытие.",
+    "purpose": [
+      "Антикоррозионное грунтование металла",
+      "Грунт под огнезащитные эмали (по источнику — под Политакс 99AK 1)"
+    ],
+    "surfaces": [
+      "metal"
+    ],
+    "usage": "Внутри помещений и на улице",
+    "applicationAreas": [
+      "Металлоконструкции",
+      "Подготовка под огнезащиту"
+    ],
+    "objectTypes": [
+      "zhilye-kompleksy",
+      "skladskie-kompleksy",
+      "kommercheskie-zdaniya",
+      "metallokonstrukcii"
+    ],
+    "tasks": [
+      "antikorrozionnaya-zaschita",
+      "ognezaschita"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Алкидная фосфатирующая грунтовка"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Однокомпонентная"
+      },
+      {
+        "label": "Блеск",
+        "value": "Матовая"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −35 до +35 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 0.07,
+      "max": 0.09,
+      "unit": "kg",
+      "basis": "per_layer",
+      "raw": "70 – 90 г/м² на слой 25 мкм",
+      "note": "Норма указана для слоя толщиной 25 мкм."
+    },
+    "packages": [
+      {
+        "size": 25,
+        "unit": "kg",
+        "label": "Металлическая тара 25 кг"
+      }
+    ],
+    "components": "Однокомпонентная",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от −35 °C до +35 °C.",
+    "calculationMethod": "Расход = площадь × норма на слой (25 мкм) × количество слоёв × коэффициент запаса.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p115292970-gruntovka-metallu-fosfatiruyuschaya.html",
+      "title": "Грунтовка по металлу фосфатирующая, алкидная (Политакс 88AL 1GS)",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-99ak-1",
+      "politaks-77pu-2s-50",
+      "politaks-44ep-2zn"
+    ],
+    "keywords": [
+      "фосфатирующая грунтовка",
+      "алкидная грунтовка",
+      "грунт по металлу",
+      "88AL"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-33ep-2sv",
+    "name": "Эпоксидный самовыравнивающийся наливной пол Политакс 33EP 2СВ",
+    "code": "Политакс 33EP 2СВ",
+    "manufacturer": "politaks",
+    "category": "promyshlennye-napolnye-pokrytiya",
+    "materialType": "floor",
+    "summary": "Двухкомпонентный эпоксидный наливной пол для внутренних помещений. Высокая прочность, декоративные и защитные свойства; защищает основание от механических и химических нагрузок, без запаха при нанесении.",
+    "purpose": [
+      "Промышленный наливной пол",
+      "Защита бетонного основания"
+    ],
+    "surfaces": [
+      "concrete"
+    ],
+    "usage": "Внутри помещений",
+    "applicationAreas": [
+      "Производственные и складские помещения",
+      "Коммерческие помещения"
+    ],
+    "objectTypes": [
+      "skladskie-kompleksy",
+      "promyshlennye-predpriyatiya",
+      "kommercheskie-zdaniya",
+      "zhilye-kompleksy"
+    ],
+    "tasks": [
+      "promyshlennye-poly",
+      "zaschita-betona"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Эпоксидный самовыравнивающийся наливной пол"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Двухкомпонентный"
+      },
+      {
+        "label": "Колеровка",
+        "value": "По каталогу (стоимость зависит от цвета)"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −20 до +25 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 1.5,
+      "max": 1.5,
+      "unit": "kg",
+      "basis": "per_thickness",
+      "raw": "1,5 кг/м² на слой при толщине 1 мм",
+      "referenceThicknessMm": 1.0
+    },
+    "packages": [
+      {
+        "size": 25,
+        "unit": "kg",
+        "label": "Комплект 25 кг (20,7 кг + 4,3 кг)"
+      }
+    ],
+    "components": "Двухкомпонентный",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от −20 °C до +25 °C.",
+    "calculationMethod": "Расход = площадь × 1,5 кг/м² × толщина слоя (мм) × коэффициент запаса. Грунтовочный слой считается отдельно.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p115173749-epoksidnyj-samovyravnivayuschijsya-nalivnoj.html",
+      "title": "Эпоксидный самовыравнивающийся наливной пол (Политакс 33EP 2СВ)",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-88ep-2g",
+      "politaks-22ep-2-100",
+      "politaks-66pu-2sv"
+    ],
+    "keywords": [
+      "эпоксидный наливной пол",
+      "наливной пол",
+      "промышленный пол",
+      "33EP"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-66pu-2sv",
+    "name": "Полиуретановый самовыравнивающийся наливной пол Политакс 66PU 2СВ",
+    "code": "Политакс 66PU 2СВ",
+    "manufacturer": "politaks",
+    "category": "promyshlennye-napolnye-pokrytiya",
+    "materialType": "floor",
+    "summary": "Двухкомпонентный полиуретановый наливной пол для внутренних помещений. Эластичный, долговечный бесшовный пол; защищает основание от интенсивных механических и вибрационных нагрузок. Наносится на бетон, дерево твёрдых пород и металл.",
+    "purpose": [
+      "Промышленный наливной пол",
+      "Защита от механических, ударных и вибрационных нагрузок"
+    ],
+    "surfaces": [
+      "concrete",
+      "metal",
+      "wood"
+    ],
+    "usage": "Преимущественно внутри помещений",
+    "applicationAreas": [
+      "Склады, ангары, терминалы",
+      "Холодильники и морозильные камеры",
+      "Производственные цеха",
+      "Гаражи, автостоянки, автомойки",
+      "Торговые и выставочные помещения"
+    ],
+    "objectTypes": [
+      "skladskie-kompleksy",
+      "promyshlennye-predpriyatiya",
+      "kommercheskie-zdaniya"
+    ],
+    "tasks": [
+      "promyshlennye-poly",
+      "zaschita-betona"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Полиуретановый самовыравнивающийся наливной пол"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Двухкомпонентный (основа + отвердитель)"
+      },
+      {
+        "label": "Колеровка",
+        "value": "По каталогу RAL"
+      },
+      {
+        "label": "Срок службы (заявлено в источнике)",
+        "value": "не менее 10 лет при толщине от 2 мм и средней интенсивности эксплуатации"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −20 до +30 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 1.2,
+      "max": 1.2,
+      "unit": "kg",
+      "basis": "per_thickness",
+      "raw": "1,2 кг/м² на слой при толщине 1 мм",
+      "referenceThicknessMm": 1.0,
+      "note": "Для неизвестной прочности/влажности основания источник рекомендует подстилающий слой 0,6–0,7 кг/м²."
+    },
+    "packages": [
+      {
+        "size": 25,
+        "unit": "kg",
+        "label": "Комплект 25 кг (20 кг + 5 кг)"
+      }
+    ],
+    "components": "Двухкомпонентный",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от −20 °C до +30 °C.",
+    "calculationMethod": "Расход = площадь × 1,2 кг/м² × толщина слоя (мм) × коэффициент запаса.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p110683988-poliuretanovyj-samovyravnivayuschijsya-nalivnoj.html",
+      "title": "Полиуретановый самовыравнивающийся наливной пол (Политакс 66PU 2СВ)",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-33ep-2sv",
+      "politaks-66pu-3pc",
+      "politaks-55pu-1s"
+    ],
+    "keywords": [
+      "полиуретановый наливной пол",
+      "склад",
+      "холодильник",
+      "66PU"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-66pu-3pc",
+    "name": "Полиуретан-цементное покрытие Политакс 66PU 3ПЦ (4–5 мм)",
+    "code": "Политакс 66PU 3ПЦ",
+    "manufacturer": "politaks",
+    "category": "promyshlennye-napolnye-pokrytiya",
+    "materialType": "floor",
+    "summary": "Трёхкомпонентное полиуретан-цементное покрытие для помещений и открытого воздуха. Ударопрочное, эластичное, влагостойкое; выдерживает высокие механические и химические нагрузки.",
+    "purpose": [
+      "Высоконагруженный промышленный пол",
+      "Защита от механических и химических нагрузок"
+    ],
+    "surfaces": [
+      "concrete"
+    ],
+    "usage": "Внутри помещений и на открытом воздухе",
+    "applicationAreas": [
+      "Производственные помещения с высокими нагрузками",
+      "Пищевые и химические производства (уточняется по проекту)"
+    ],
+    "objectTypes": [
+      "promyshlennye-predpriyatiya",
+      "skladskie-kompleksy"
+    ],
+    "tasks": [
+      "promyshlennye-poly",
+      "zaschita-betona"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Полиуретан-цементное покрытие"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Трёхкомпонентное"
+      },
+      {
+        "label": "Варианты толщины (источник)",
+        "value": "2–3 мм, 4–5 мм, 6–12 мм"
+      },
+      {
+        "label": "Расход по вариантам",
+        "value": "1,85 / 1,90 / 1,95 кг/м² на 1 мм"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от +5 до +30 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 1.9,
+      "max": 1.9,
+      "unit": "kg",
+      "basis": "per_thickness",
+      "raw": "1,90 кг/м² на слой при толщине 1 мм (вариант 4–5 мм)",
+      "referenceThicknessMm": 1.0,
+      "note": "Для вариантов 2–3 мм и 6–12 мм источник указывает 1,85 и 1,95 кг/м² на 1 мм."
+    },
+    "packages": [
+      {
+        "size": 38,
+        "unit": "kg",
+        "label": "Комплект 38 кг (вариант 4–5 мм)"
+      }
+    ],
+    "components": "Трёхкомпонентное",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от +5 °C до +30 °C.",
+    "calculationMethod": "Расход = площадь × 1,90 кг/м² × толщина (мм) × коэффициент запаса.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p115117861-poliuretan-tsementnoe-pokrytie.html",
+      "title": "Полиуретан-цементное покрытие (Политакс 66PU 3ПЦ) 4-5 мм",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-66pu-2sv",
+      "politaks-33ep-2sv"
+    ],
+    "keywords": [
+      "полиуретан-цемент",
+      "полиуретан-цементное покрытие",
+      "промышленный пол",
+      "66PU 3ПЦ"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-22ep-2-100",
+    "name": "Эпоксидная эмаль самовыравнивающаяся без растворителя Политакс 22EP 2/100",
+    "code": "Политакс 22EP 2/100",
+    "manufacturer": "politaks",
+    "category": "promyshlennye-napolnye-pokrytiya",
+    "materialType": "enamel",
+    "summary": "Двухкомпонентная эпоксидная фактурная эмаль для бетона, 100% эпоксид без запаха. До 500 мкм в один слой, устраняет мелкие дефекты пола; применяется внутри помещений и «под навесом».",
+    "purpose": [
+      "Тонкослойное покрытие бетонного пола",
+      "Защита от химической нагрузки"
+    ],
+    "surfaces": [
+      "concrete"
+    ],
+    "usage": "Внутри помещений и «под навесом»",
+    "applicationAreas": [
+      "Полы складских и производственных помещений",
+      "Технические помещения"
+    ],
+    "objectTypes": [
+      "skladskie-kompleksy",
+      "promyshlennye-predpriyatiya",
+      "kommercheskie-zdaniya",
+      "zhilye-kompleksy"
+    ],
+    "tasks": [
+      "promyshlennye-poly",
+      "zaschita-betona"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Эпоксидная эмаль, без растворителя"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Двухкомпонентная"
+      },
+      {
+        "label": "Блеск",
+        "value": "Глянцевая"
+      },
+      {
+        "label": "Толщина за один слой",
+        "value": "до 500 мкм (по данным источника)"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −35 до +35 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 0.25,
+      "max": 0.35,
+      "unit": "kg",
+      "basis": "per_layer",
+      "raw": "250 – 350 г/м² на слой"
+    },
+    "packages": [
+      {
+        "size": 25,
+        "unit": "kg",
+        "label": "Комплект 25 кг (21,5 кг + 3,5 кг)"
+      }
+    ],
+    "components": "Двухкомпонентная",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от −35 °C до +35 °C.",
+    "calculationMethod": "Расход = площадь × норма на слой × количество слоёв × коэффициент запаса.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p115188090-epoksidnaya-emal-samovyravnivayuschayasya.html",
+      "title": "Эпоксидная эмаль самовыравнивающаяся, без растворителя, глянцевая (Политакс 22ЕР 2/100)",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-88ep-2g",
+      "politaks-33ep-2sv"
+    ],
+    "keywords": [
+      "эпоксидная эмаль для бетона",
+      "покрытие пола",
+      "без растворителя",
+      "22EP"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-88ep-2g",
+    "name": "Эпоксидная грунтовка для бетона Политакс 88ЕР 2G",
+    "code": "88ЕР 2G",
+    "manufacturer": "politaks",
+    "category": "gruntovki-i-propitki",
+    "materialType": "primer",
+    "summary": "Двухкомпонентный эпоксидный грунт для бетона перед окраской или устройством наливного эпоксидного пола. Упрочняет и обеспыливает поверхность, создаёт адгезионный слой; может использоваться как самостоятельное защитное покрытие.",
+    "purpose": [
+      "Грунтование бетона перед наливным полом",
+      "Обеспыливание и упрочнение основания"
+    ],
+    "surfaces": [
+      "concrete"
+    ],
+    "usage": "Бетон различной марочной прочности",
+    "applicationAreas": [
+      "Подготовка основания под эпоксидные полы и окраску"
+    ],
+    "objectTypes": [
+      "skladskie-kompleksy",
+      "promyshlennye-predpriyatiya",
+      "kommercheskie-zdaniya",
+      "zhilye-kompleksy"
+    ],
+    "tasks": [
+      "promyshlennye-poly",
+      "zaschita-betona"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Эпоксидная грунтовка"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Двухкомпонентная"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −35 до +35 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 0.25,
+      "max": 0.35,
+      "unit": "kg",
+      "basis": "per_layer",
+      "raw": "250 – 350 г/м² на слой"
+    },
+    "packages": [
+      {
+        "size": 20,
+        "unit": "kg",
+        "label": "Комплект 20 кг (17 кг + 3 кг)"
+      }
+    ],
+    "components": "Двухкомпонентная",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от −35 °C до +35 °C.",
+    "calculationMethod": "Расход = площадь × норма на слой × количество слоёв × коэффициент запаса.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p110638790-epoksidnaya-gruntovka-dlya.html",
+      "title": "Эпоксидная грунтовка для бетона (Политакс 88ЕР 2G)",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-33ep-2sv",
+      "politaks-22ep-2-100",
+      "politaks-55pu-1s"
+    ],
+    "keywords": [
+      "эпоксидная грунтовка",
+      "грунтовка для бетона",
+      "наливной пол",
+      "88EP"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-55pu-1s",
+    "name": "Пропитка полиуретановая упрочняющая Политакс 55PU 1С",
+    "code": "55PU 1С",
+    "manufacturer": "politaks",
+    "category": "gruntovki-i-propitki",
+    "materialType": "impregnation",
+    "summary": "Однокомпонентная полиуретановая пропитка для бетона с высоким сухим остатком. По данным источника упрочняет основание в 2–3 раза, обеспыливает поверхность и может служить самостоятельным химстойким покрытием.",
+    "purpose": [
+      "Упрочнение и обеспыливание бетона",
+      "Подготовка основания под полимерные покрытия"
+    ],
+    "surfaces": [
+      "concrete",
+      "facade"
+    ],
+    "usage": "Бетон, штукатурка, кирпич и другие пористые материалы",
+    "applicationAreas": [
+      "Паркинги, склады, холодильные камеры",
+      "Производственные помещения",
+      "Объекты водоканала и дорожного строительства"
+    ],
+    "objectTypes": [
+      "skladskie-kompleksy",
+      "promyshlennye-predpriyatiya",
+      "infrastrukturnye-obekty",
+      "kommercheskie-zdaniya"
+    ],
+    "tasks": [
+      "zaschita-betona",
+      "promyshlennye-poly"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Полиуретановая пропитка, отверждается влагой воздуха"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Однокомпонентная"
+      },
+      {
+        "label": "Контакт с питьевой водой и продуктами",
+        "value": "Допускается (по данным источника)"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −35 до +35 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 0.3,
+      "max": 1.0,
+      "unit": "kg",
+      "basis": "per_layer",
+      "raw": "300 – 1000 г/м² на слой",
+      "note": "Широкий диапазон зависит от пористости основания — уточняется пробным участком."
+    },
+    "packages": [
+      {
+        "size": 20,
+        "unit": "kg",
+        "label": "Металлическая тара 20 кг"
+      }
+    ],
+    "components": "Однокомпонентная",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от −35 °C до +35 °C.",
+    "calculationMethod": "Расход = площадь × норма на слой × количество слоёв × коэффициент запаса.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p110684191-propitka-poliuretanovaya-uprochnyayuschaya.html",
+      "title": "Пропитка полиуретановая упрочняющая с высоким сухим остатком (Политакс 55PU 1С)",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-88ep-2g",
+      "politaks-66pu-2sv"
+    ],
+    "keywords": [
+      "упрочняющая пропитка",
+      "пропитка для бетона",
+      "обеспыливание",
+      "55PU"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-22ep-2ks",
+    "name": "Кислотоупорная эмаль толстослойная Политакс 22EP 2КС",
+    "code": "Политакс 22EP 2КС",
+    "manufacturer": "politaks",
+    "category": "himstoykie-pokrytiya",
+    "materialType": "enamel",
+    "summary": "Двухкомпонентная эпоксидная кислотоупорная эмаль для бетона, до 500 мкм. Защищает бетон от растворов кислот, щелочей и растворителей, выдерживает высокие механические нагрузки. Применяется внутри помещений.",
+    "purpose": [
+      "Химзащита бетона",
+      "Защита от кислот, щелочей и растворителей"
+    ],
+    "surfaces": [
+      "concrete"
+    ],
+    "usage": "Внутри помещений",
+    "applicationAreas": [
+      "Химические и производственные цеха",
+      "Аккумуляторные, лаборатории, технические помещения (по проекту)"
+    ],
+    "objectTypes": [
+      "promyshlennye-predpriyatiya"
+    ],
+    "tasks": [
+      "zaschita-betona",
+      "promyshlennye-poly"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Эпоксидная кислотоупорная эмаль"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Двухкомпонентная"
+      },
+      {
+        "label": "Толщина",
+        "value": "до 500 мкм"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −35 до +35 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 0.3,
+      "max": 0.4,
+      "unit": "kg",
+      "basis": "per_layer",
+      "raw": "300 – 400 г/м² на слой"
+    },
+    "packages": [
+      {
+        "size": 28,
+        "unit": "kg",
+        "label": "Комплект 28 кг (25 кг + 3 кг)"
+      }
+    ],
+    "components": "Двухкомпонентная",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от −35 °C до +35 °C.",
+    "calculationMethod": "Расход = площадь × норма на слой × количество слоёв × коэффициент запаса.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p115253900-kislotoupornaya-emal-tolstoslojnaya.html",
+      "title": "Кислотоупорная эмаль толстослойная, полуглянцевая (Политакс 22ЕР 2КC)",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-88ep-2g",
+      "politaks-22ep-2-100"
+    ],
+    "keywords": [
+      "кислотоупорная эмаль",
+      "химстойкое покрытие",
+      "бетон",
+      "22EP 2КС"
+    ],
+    "sourceNotes": [
+      "Заголовок источника — «полуглянцевая», описание — «глянцевая». Требуется сверка с TDS."
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01"
+  },
+  {
+    "slug": "politaks-11ak-1-75",
+    "name": "Дорожная краска для асфальта, бетона и бордюрного камня Политакс 11АК 1/75",
+    "code": "Политакс 11АК 1/75",
+    "manufacturer": "politaks",
+    "category": "dorozhnaya-razmetka",
+    "materialType": "paint",
+    "summary": "Однокомпонентная акрил-виниловая краска для асфальта и бетона. Матовая, быстросохнущая, УФ-стойкая, масло-бензостойкая. Для дорожной разметки и как покрытие для бетона внутри помещений и на улице.",
+    "purpose": [
+      "Дорожная разметка",
+      "Окраска бетона и бордюрного камня"
+    ],
+    "surfaces": [
+      "asphalt",
+      "concrete"
+    ],
+    "usage": "Внутри помещений и на улице",
+    "applicationAreas": [
+      "Разметка парковок, проездов, складских территорий",
+      "Бордюрный камень"
+    ],
+    "objectTypes": [
+      "skladskie-kompleksy",
+      "infrastrukturnye-obekty",
+      "kommercheskie-zdaniya",
+      "zhilye-kompleksy"
+    ],
+    "tasks": [
+      "dorozhnaya-razmetka"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Акрил-виниловая краска"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Однокомпонентная"
+      },
+      {
+        "label": "Блеск",
+        "value": "Матовая"
+      },
+      {
+        "label": "Свойства",
+        "value": "Быстросохнущая, УФ-стойкая, масло-бензостойкая"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −35 до +35 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 0.2,
+      "max": 0.25,
+      "unit": "kg",
+      "basis": "per_layer",
+      "raw": "200 – 250 г/м² на слой"
+    },
+    "packages": [
+      {
+        "size": 30,
+        "unit": "kg",
+        "label": "Металлическая тара 30 кг"
+      }
+    ],
+    "components": "Однокомпонентная",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от −35 °C до +35 °C.",
+    "calculationMethod": "Расход = площадь разметки × норма на слой × количество слоёв × коэффициент запаса.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p115178919-dorozhnaya-kraska-dlya.html",
+      "title": "Дорожная краска для асфальта, бетона и бордюрного камня (Политакс 11АК 1/75) матовая",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-55pu-1s"
+    ],
+    "keywords": [
+      "дорожная краска",
+      "разметка",
+      "асфальт",
+      "бордюр",
+      "11АК"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-11ak-1-70",
+    "name": "Фасадная краска акриловая с силиконом Политакс 11АК 1/70",
+    "code": "Политакс 11АК 1/70",
+    "manufacturer": "politaks",
+    "category": "fasadnye-kraski",
+    "materialType": "paint",
+    "summary": "Однокомпонентная акриловая фасадная краска с силиконом. Морозостойкая, водоотталкивающая, паропроницаемая; для защиты фасадов в гражданском и промышленном строительстве.",
+    "purpose": [
+      "Защита и отделка фасадов"
+    ],
+    "surfaces": [
+      "facade",
+      "concrete"
+    ],
+    "usage": "Фасады в гражданском и промышленном строительстве",
+    "applicationAreas": [
+      "Фасады жилых и коммерческих зданий",
+      "Фасады промышленных зданий"
+    ],
+    "objectTypes": [
+      "zhilye-kompleksy",
+      "kommercheskie-zdaniya",
+      "promyshlennye-predpriyatiya"
+    ],
+    "tasks": [
+      "fasady-i-otdelka"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Акриловая краска с силиконом"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Однокомпонентная"
+      },
+      {
+        "label": "Блеск",
+        "value": "Матовая"
+      },
+      {
+        "label": "Свойства",
+        "value": "Морозостойкая, водоотталкивающая, паропроницаемая"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −35 до +35 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 0.2,
+      "max": 0.25,
+      "unit": "kg",
+      "basis": "per_layer",
+      "raw": "200-250 г/м² на слой"
+    },
+    "packages": [
+      {
+        "size": 25,
+        "unit": "kg",
+        "label": "Металлическая тара 25 кг"
+      }
+    ],
+    "components": "Однокомпонентная",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от −35 °C до +35 °C.",
+    "calculationMethod": "Расход = площадь × норма на слой × количество слоёв × коэффициент запаса.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p115339614-fasadnaya-kraska-akrilovaya.html",
+      "title": "Фасадная краска акриловая с силиконом, матовая (Политакс 11АК 1/70)",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-55pu-1s"
+    ],
+    "keywords": [
+      "фасадная краска",
+      "акриловая",
+      "силикон",
+      "фасад",
+      "11АК 1/70"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-88pu-2p",
+    "name": "УФ-стойкий полиуретановый лак полуглянцевый Политакс 88PU 2П",
+    "code": "Политакс 88PU 2П",
+    "manufacturer": "politaks",
+    "category": "laki",
+    "materialType": "lacquer",
+    "summary": "Двухкомпонентный УФ-стойкий полиуретановый лак для бетона, металла и дерева. Полуглянцевый (блеск 35–40%), атмосферостойкий, ударопрочный; для финишной отделки полимерных покрытий внутри и на улице.",
+    "purpose": [
+      "Финишный слой полимерных покрытий",
+      "УФ- и атмосферостойкая защита"
+    ],
+    "surfaces": [
+      "concrete",
+      "metal",
+      "wood"
+    ],
+    "usage": "Внутри помещений и на улице",
+    "applicationAreas": [
+      "Финиш наливных полов с наполнителем",
+      "Защита покрытий от УФ"
+    ],
+    "objectTypes": [
+      "skladskie-kompleksy",
+      "kommercheskie-zdaniya",
+      "promyshlennye-predpriyatiya"
+    ],
+    "tasks": [
+      "promyshlennye-poly",
+      "zaschita-betona"
+    ],
+    "specs": [
+      {
+        "label": "Тип",
+        "value": "Полиуретановый лак"
+      },
+      {
+        "label": "Компоненты",
+        "value": "Двухкомпонентный"
+      },
+      {
+        "label": "Блеск",
+        "value": "Полуглянцевый, 35–40%"
+      },
+      {
+        "label": "Свойства",
+        "value": "УФ-стойкий, атмосферостойкий, ударопрочный"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от 0 до +25 °C, 6 месяцев"
+      }
+    ],
+    "consumption": {
+      "min": 0.07,
+      "max": 0.1,
+      "unit": "kg",
+      "basis": "per_layer",
+      "raw": "70 – 100 г/м² на слой"
+    },
+    "packages": [
+      {
+        "size": 20,
+        "unit": "kg",
+        "label": "Комплект 20 кг (17 кг + 3 кг)"
+      }
+    ],
+    "components": "Двухкомпонентный",
+    "storage": "Гарантийный срок хранения — 6 месяцев; от 0 °C до +25 °C.",
+    "calculationMethod": "Расход = площадь × норма на слой × количество слоёв × коэффициент запаса.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p115329557-stojkij-poliuretanovyj-lak.html",
+      "title": "УФ-стойкий полиуретановый лак, полуглянцевый (блеск 35-40%)",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-66pu-2sv",
+      "politaks-33ep-2sv"
+    ],
+    "keywords": [
+      "полиуретановый лак",
+      "УФ-стойкий лак",
+      "финишный лак",
+      "88PU"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  },
+  {
+    "slug": "politaks-r",
+    "name": "Разбавитель Политакс Р",
+    "code": "Политакс Р",
+    "manufacturer": "politaks",
+    "category": "rastvoriteli",
+    "materialType": "solvent",
+    "summary": "Разбавитель для материалов Политакс. Поставляется в литрах (тара 20 л, 10 л, 5 л). Назначение и совместимость с конкретным материалом уточняются по технической документации.",
+    "purpose": [
+      "Разбавление лакокрасочных материалов",
+      "Очистка инструмента (уточняется по TDS)"
+    ],
+    "surfaces": [],
+    "usage": "Сопутствующий материал",
+    "applicationAreas": [
+      "Сопутствующий материал к системам покрытий"
+    ],
+    "objectTypes": [
+      "skladskie-kompleksy",
+      "promyshlennye-predpriyatiya",
+      "kommercheskie-zdaniya",
+      "zhilye-kompleksy",
+      "metallokonstrukcii",
+      "infrastrukturnye-obekty"
+    ],
+    "tasks": [
+      "antikorrozionnaya-zaschita",
+      "promyshlennye-poly"
+    ],
+    "specs": [
+      {
+        "label": "Единица поставки",
+        "value": "литры"
+      },
+      {
+        "label": "Тара",
+        "value": "20 л, 10 л, 5 л"
+      },
+      {
+        "label": "Хранение и транспортировка",
+        "value": "от −35 до +35 °C, до 6 месяцев"
+      }
+    ],
+    "consumption": null,
+    "packages": [
+      {
+        "size": 20,
+        "unit": "l",
+        "label": "Металлическая тара 20 л"
+      },
+      {
+        "size": 10,
+        "unit": "l",
+        "label": "Металлическая тара 10 л"
+      },
+      {
+        "size": 5,
+        "unit": "l",
+        "label": "Металлическая тара 5 л"
+      }
+    ],
+    "components": "—",
+    "storage": "Гарантийный срок хранения — до 6 месяцев; от −35 °C до +35 °C.",
+    "calculationMethod": "Норма расхода в источнике не указана: объём разбавителя зависит от материала и способа нанесения. Укажите требуемый объём в литрах вручную.",
+    "technicalSource": {
+      "url": "https://innoversagroup.kz/p115339632-razbavitel-politaks-litrah.html",
+      "title": "Разбавитель Политакс Р (в литрах)",
+      "publisher": "INNOVERSA GROUP (витрина на Satu.kz)",
+      "retrievedAt": "2026-12-01"
+    },
+    "related": [
+      "politaks-22ep-2s",
+      "politaks-77pu-2s-50"
+    ],
+    "keywords": [
+      "разбавитель",
+      "растворитель",
+      "Политакс Р"
+    ],
+    "density": null,
+    "numberOfLayers": null,
+    "documents": [],
+    "dataStatus": "source-confirmed",
+    "sourceDate": "2026-12-01",
+    "sourceNotes": []
+  }
+]
